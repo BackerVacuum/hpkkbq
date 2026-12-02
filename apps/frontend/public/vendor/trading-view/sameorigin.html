@@ -1,0 +1,20 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!--
+Used as the source of the library's iframe when the iframe_loading_same_origin feature is enabled.
+See CL-2137.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>sameorigin.html</title>
+	<script>
+		window.addEventListener('load', () => {
+			window.dispatchEvent(new Event('sameOriginLoad'));
+		});
+	</script>
+</head>
+<body>
+</body>
+</html>

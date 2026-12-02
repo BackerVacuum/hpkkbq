@@ -1,0 +1,21 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "exchange-sdk"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+backend.workspace = true
+chrono.workspace = true
+futures-util.workspace = true
+reqwest.workspace = true
+rust_decimal.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+
+[dev-dependencies]
+anyhow.workspace = true
+exchange-test-utils.workspace = true

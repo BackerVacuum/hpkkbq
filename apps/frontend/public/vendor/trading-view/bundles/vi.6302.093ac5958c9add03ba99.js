@@ -1,0 +1,2 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+(self.webpackChunktradingview=self.webpackChunktradingview||[]).push([[6302],{80591:e=>{e.exports={en:["Color Theme '{themeName}' already exists. Do you really want to replace it?"],vi:["Chủ đề màu '{themeName}' đã tồn tại. Bạn có thực sự muốn thay thế nó?"]}},20368:e=>{e.exports={en:["Save Theme As"],vi:["Lưu Chủ đề Là"]}},67352:e=>{e.exports={en:["Theme name"],vi:["Tên Chủ đề"]}}}]);

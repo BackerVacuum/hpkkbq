@@ -1,0 +1,71 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO markets (id, base_ticker, quote_ticker, tick_size, lot_size, min_size, maker_fee_bps, taker_fee_bps) VALUES ($1, $2, $3, $4, $5, $6, $7, $8) RETURNING id, base_ticker, quote_ticker, tick_size, lot_size, min_size, maker_fee_bps, taker_fee_bps",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Text"
+      },
+      {
+        "ordinal": 1,
+        "name": "base_ticker",
+        "type_info": "Text"
+      },
+      {
+        "ordinal": 2,
+        "name": "quote_ticker",
+        "type_info": "Text"
+      },
+      {
+        "ordinal": 3,
+        "name": "tick_size",
+        "type_info": "Numeric"
+      },
+      {
+        "ordinal": 4,
+        "name": "lot_size",
+        "type_info": "Numeric"
+      },
+      {
+        "ordinal": 5,
+        "name": "min_size",
+        "type_info": "Numeric"
+      },
+      {
+        "ordinal": 6,
+        "name": "maker_fee_bps",
+        "type_info": "Int4"
+      },
+      {
+        "ordinal": 7,
+        "name": "taker_fee_bps",
+        "type_info": "Int4"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Text",
+        "Text",
+        "Numeric",
+        "Numeric",
+        "Numeric",
+        "Int4",
+        "Int4"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "2b189aaf594e977bef2d331f2f09882585716ff7e2f85ca8ca9e4a85a89c74b1"
+}
